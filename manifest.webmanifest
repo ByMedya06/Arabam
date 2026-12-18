@@ -1,0 +1,11 @@
+{
+  "name": "Arabam - Araç Takip",
+  "short_name": "Arabam",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "lang": "tr",
+  "description": "Kişisel araç gider, yakıt ve bakım takibi."
+}
